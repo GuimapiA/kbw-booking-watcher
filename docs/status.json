@@ -1,11 +1,11 @@
 {
-  "last_check_utc": "2026-12-01T14:01:32.204966+00:00",
+  "last_check_utc": "2026-12-01T14:06:47.622187+00:00",
   "targets": [
     {
       "name": "Yaoundé - Deutsch B2",
       "page_url": "https://kbw-personal-services.butlerapp2.de/demo#/courses?fcourses=yaounde_deutsch_b2",
       "session_count": 23,
-      "open_count": 0,
+      "open_count": 1,
       "error": false
     },
     {
@@ -19,14 +19,14 @@
       "name": "Douala - Deutsch B1",
       "page_url": "https://kbw-personal-services.butlerapp2.de/demo#/courses?fcourses=douala_deutsch_b1",
       "session_count": 12,
-      "open_count": 1,
+      "open_count": 2,
       "error": false
     },
     {
       "name": "Yaoundé - Deutsch B1",
       "page_url": "https://kbw-personal-services.butlerapp2.de/demo#/courses?fcourses=yaounde_deutsch_b1",
       "session_count": 13,
-      "open_count": 0,
+      "open_count": 2,
       "error": false
     },
     {

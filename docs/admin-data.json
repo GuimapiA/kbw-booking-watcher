@@ -12,15 +12,15 @@
   "emails": [
     "armandinepako@gmail.com",
     "axelnoumedem62@gmail.com",
-    "assonfackdesiree@gmail.com",
     "jospinsonagou5@gmail.com",
+    "assonfackdesiree@gmail.com",
     "estellebidzogo6@gmail.com"
   ],
   "availability": [
     {
       "target": "Yaoundé - Deutsch B2",
-      "open_raw": 0,
-      "open_legal": 0
+      "open_raw": 1,
+      "open_legal": 1
     },
     {
       "target": "Douala - Deutsch B2",
@@ -29,13 +29,13 @@
     },
     {
       "target": "Douala - Deutsch B1",
-      "open_raw": 1,
-      "open_legal": 1
+      "open_raw": 2,
+      "open_legal": 2
     },
     {
       "target": "Yaoundé - Deutsch B1",
-      "open_raw": 0,
-      "open_legal": 0
+      "open_raw": 2,
+      "open_legal": 2
     },
     {
       "target": "Yaoundé - Deutsch B2 Schriftlich Wiederholungsprüfung",
