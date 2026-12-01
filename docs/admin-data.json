@@ -11,10 +11,10 @@
   ],
   "emails": [
     "estellebidzogo6@gmail.com",
-    "jospinsonagou5@gmail.com",
-    "armandinepako@gmail.com",
     "assonfackdesiree@gmail.com",
-    "axelnoumedem62@gmail.com"
+    "axelnoumedem62@gmail.com",
+    "armandinepako@gmail.com",
+    "jospinsonagou5@gmail.com"
   ],
   "availability": [
     {
@@ -29,8 +29,8 @@
     },
     {
       "target": "Douala - Deutsch B1",
-      "open_raw": 0,
-      "open_legal": 0
+      "open_raw": 1,
+      "open_legal": 1
     },
     {
       "target": "Yaoundé - Deutsch B1",
