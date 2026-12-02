@@ -1,11 +1,11 @@
 {
-  "last_check_utc": "2026-12-02T15:41:06.477266+00:00",
+  "last_check_utc": "2026-12-02T15:46:44.503732+00:00",
   "targets": [
     {
       "name": "Yaoundé - Deutsch B2",
       "page_url": "https://kbw-personal-services.butlerapp2.de/demo#/courses?fcourses=yaounde_deutsch_b2",
       "session_count": 30,
-      "open_count": 2,
+      "open_count": 0,
       "error": false
     },
     {
